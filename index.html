@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <title>Library User Profile</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+  <h1>📚 User Profile </h1>
+
+  <button onclick="toggleDarkMode()">🌙 Dark Mode</button>
+
+  <!-- Columns Section -->
+  <div class="columns">
+
+    <!-- 1.Personal Info -->
+    <div class="card">
+      <h2>👤 personal Info</h2>
+
+      <img id="avatarPreview" src="https://via.placeholder.com/100" class="avatar">
+
+      <p>👤 Name: </p>
+      <p>📱 number: </p>
+      <p>📧 Email: </p>
+      <p>🆔 Member ID: </p>
+      <p>📅 Subscription: </p>
+    </div>
+
+    <!-- 2- Interactions -->
+    <div class="card">
+      <h2>⭐ Interactions</h2>
+
+      <p>📖 Interests: </p>
+      <p>🔔 Notifications: </p>
+      <p>🌐 Language: </p>
+      <button onclick="buyBook(this)">Buy Book</button>
+    </div>
+
+  </div>
+
+  <!-- 3- Library Activity -->
+  <div class="card">
+    <h2>📚 Library Activity</h2>
+
+    <p>Borrowed Books: </p>
+    <p>History: </p>
+    <p>Wishlist: </p>
+    <p>Reservations: </p>
+  </div>
+
+  <!-- 4- Financials -->
+  <div class="card">
+  <h2>💰 Financials</h2>
+
+  <p> Fines: </p>
+  <p> Wallet Balance: </p>
+  <p> Last Payment: </p>
+  <p> Due Date: </p>
+  <p> Account Status: </p>
+  <p> No pending fines</p>
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
